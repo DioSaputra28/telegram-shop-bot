@@ -1,0 +1,173 @@
+
+> dev
+> nuxt dev --port 3010 --host 127.0.0.1 --port 3010
+
+[log] [90m│[39m
+[34m●[39m  Nuxt 3.21.1 (with Nitro 2.13.1, Vite 7.3.1 and Vue 3.5.29)
+[log] [get-port] Unable to find an available port (tried 3010 on host "127.0.0.1"). Using alternative port 3000.
+[log] 
+  ➜ Local:    http://127.0.0.1:3000/panel/
+  ➜ Network:  use --host to expose
+
+[info] [nuxt:tailwindcss] Using Tailw[success] [nitro] Nuxt Nitro server built in 2607ms
+[info] Vite server warme[success] Vite server built in 2169ms
+[success] [nitro] Nuxt Nitro server built in 2228ms
+[info] Vite server warmed up in 2ms
+[info] Vite client warmed up in 3ms
+[info] [nuxt] Compiled `plugins.client.mjs[info] .nuxt/dist directory has been removed. Restarting Nuxt...
+[info] [nuxt:tailwindcss] Using Tailwind CSS from ~/assets/css/tailwin[info][success] Vite client built in 36ms
+[error] Pre-transform error: Failed to resolve import "#app-manifest" [error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m (x2)
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m (x3)
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsU[success] Vite server built in 1544ms
+[error] Pre-transform error: Fai[success] Vite server built in 1602ms
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsU[success] [nitro] Nuxt Nitro server built in 1955ms
+[info] Vite server[success] [nitro] Nuxt Nitro server built in 2430ms
+[i[info] .nuxt/dist directory has been removed. Restarting Nuxt...
+[info] [nuxt:tailwindcss] Using Tailwind CSS from ~/assets/css/tailwin[info][success] Vite client built in 31ms
+[success] Vite server built in 1405ms
+[success] [nitro] Nuxt Nitro server built in 2381ms
+[info] Vite server[success] [nitro] Nuxt Nitro server built in 2394ms
+[i[success] [nitro] Nuxt Nitro server built in 1602ms
+[log] [error] [request error] [unhandled] [GET] http://127.0.0.1:3010/panel/login
+
+ 
+[31mℹ Error: Package import specifier "#internal/nuxt/paths" is not defined in package ./package.json imported from ./.nuxt/dist/server/server.mjs[39m
+
+[2m ⁃ at [3mimportNotDefined[23m ([3mnode:internal/modules/esm/resolve:300:10[23m)[22m
+[2m ⁃ at [3mpackageImportsResolve[23m ([3mnode:internal/modules/esm/resolve:750:9[23m)[22m
+[2m ⁃ at [3mmoduleResolve[23m ([3mnode:internal/modules/esm/resolve:843:16[23m)[22m
+[2m ⁃ at [3mdefaultResolve[23m ([3mnode:internal/modules/esm/resolve:983:11[23m)[22m
+[2m ⁃ at [3m#cachedDefaultResolve[23m ([3mnode:internal/modules/esm/loader:731:20[23m)[22m
+[2m ⁃ at [3mModuleLoader.resolve[23m ([3mnode:internal/modules/esm/loader:708:38[23m)[22m
+[2m ⁃ at [3mModuleLoader.getModuleJobForImport[23m ([3mnode:internal/modules/esm/loader:310:38[23m)[22m
+[2m ⁃ at [3mModuleJob._link[23m ([3mnode:internal/modules/esm/module_job:182:49[23m)[22m
+[2m ⁃ at [3mprocess.processTicksAndRejections[23m ([3mnode:internal/process/task_queues:105:5[23m)[22m
+
+[31m[CAUSE][39m
+TypeError {
+  stack: 'Package import specifier "#internal/nuxt/paths" is not defined in package ./package.json imported from ./.nuxt/dist/server/server.mjs\n' +
+  '    at importNotDefined (node:internal/modules/esm/resolve:300:10)\n' +
+  '    at packageImportsResolve (node:internal/modules/esm/resolve:750:9)\n' +
+  '    at moduleResolve (node:internal/modules/esm/resolve:843:16)\n' +
+  '    at defaultResolve (node:internal/modules/esm/resolve:983:11)\n' +
+  '    at #cachedDefaultResolve (node:internal/modules/esm/loader:731:20)\n' +
+  '    at ModuleLoader.resolve (node:internal/modules/esm/loader:708:38)\n' +
+  '    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:310:38)\n' +
+  '    at ModuleJob._link (node:internal/modules/esm/module_job:182:49)\n' +
+  '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)',
+  code: 'ERR_PACKAGE_IMPORT_NOT_DEFINED',
+  message: 'Package import specifier "#internal/nuxt/paths" is not defined in 
+  package 
+  ./package.json 
+  imported from 
+  ./.nuxt/dist/server/server.mjs',
+}
+[log] [error] [request error] [unhandled] [GET] http://127.0.0.1:3010/panel/styleguide
+
+ 
+[31mℹ Error: Package import specifier "#internal/nuxt/paths" is not defined in package ./package.json imported from ./.nuxt/dist/server/server.mjs[39m
+
+[2m ⁃ at [3mimportNotDefined[23m ([3mnode:internal/modules/esm/resolve:300:10[23m)[22m
+[2m ⁃ at [3mpackageImportsResolve[23m ([3mnode:internal/modules/esm/resolve:750:9[23m)[22m
+[2m ⁃ at [3mmoduleResolve[23m ([3mnode:internal/modules/esm/resolve:843:16[23m)[22m
+[2m ⁃ at [3mdefaultResolve[23m ([3mnode:internal/modules/esm/resolve:983:11[23m)[22m
+[2m ⁃ at [3m#cachedDefaultResolve[23m ([3mnode:internal/modules/esm/loader:731:20[23m)[22m
+[2m ⁃ at [3mModuleLoader.resolve[23m ([3mnode:internal/modules/esm/loader:708:38[23m)[22m
+[2m ⁃ at [3mModuleLoader.getModuleJobForImport[23m ([3mnode:internal/modules/esm/loader:310:38[23m)[22m
+[2m ⁃ at [3mModuleJob._link[23m ([3mnode:internal/modules/esm/module_job:182:49[23m)[22m
+[2m ⁃ at [3mprocess.processTicksAndRejections[23m ([3mnode:internal/process/task_queues:105:5[23m)[22m
+
+[31m[CAUSE][39m
+TypeError {
+  stack: 'Package import specifier "#internal/nuxt/paths" is not defined in package ./package.json imported from ./.nuxt/dist/server/server.mjs\n' +
+  '    at importNotDefined (node:internal/modules/esm/resolve:300:10)\n' +
+  '    at packageImportsResolve (node:internal/modules/esm/resolve:750:9)\n' +
+  '    at moduleResolve (node:internal/modules/esm/resolve:843:16)\n' +
+  '    at defaultResolve (node:internal/modules/esm/resolve:983:11)\n' +
+  '    at #cachedDefaultResolve (node:internal/modules/esm/loader:731:20)\n' +
+  '    at ModuleLoader.resolve (node:internal/modules/esm/loader:708:38)\n' +
+  '    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:310:38)\n' +
+  '    at ModuleJob._link (node:internal/modules/esm/module_job:182:49)\n' +
+  '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)',
+  code: 'ERR_PACKAGE_IMPORT_NOT_DEFINED',
+  message: 'Package import specifier "#internal/nuxt/paths" is not defined in 
+  package 
+  ./package.json 
+  imported from 
+  ./.nuxt/dist/server/server.mjs',
+}
+[log] [error] [request error] [unhandled] [GET] http://127.0.0.1:3010/panel/panel/styleguide
+
+ 
+[31mℹ Error: Package import specifier "#internal/nuxt/paths" is not defined in package ./package.json imported from ./.nuxt/dist/server/server.mjs[39m
+
+[2m ⁃ at [3mimportNotDefined[23m ([3mnode:internal/modules/esm/resolve:300:10[23m)[22m
+[2m ⁃ at [3mpackageImportsResolve[23m ([3mnode:internal/modules/esm/resolve:750:9[23m)[22m
+[2m ⁃ at [3mmoduleResolve[23m ([3mnode:internal/modules/esm/resolve:843:16[23m)[22m
+[2m ⁃ at [3mdefaultResolve[23m ([3mnode:internal/modules/esm/resolve:983:11[23m)[22m
+[2m ⁃ at [3m#cachedDefaultResolve[23m ([3mnode:internal/modules/esm/loader:731:20[23m)[22m
+[2m ⁃ at [3mModuleLoader.resolve[23m ([3mnode:internal/modules/esm/loader:708:38[23m)[22m
+[2m ⁃ at [3mModuleLoader.getModuleJobForImport[23m ([3mnode:internal/modules/esm/loader:310:38[23m)[22m
+[2m ⁃ at [3mModuleJob._link[23m ([3mnode:internal/modules/esm/module_job:182:49[23m)[22m
+[2m ⁃ at [3mprocess.processTicksAndRejections[23m ([3mnode:internal/process/task_queues:105:5[23m)[22m
+
+[31m[CAUSE][39m
+TypeError {
+  stack: 'Package import specifier "#internal/nuxt/paths" is not defined in package ./package.json imported from ./.nuxt/dist/server/server.mjs\n' +
+  '    at importNotDefined (node:internal/modules/esm/resolve:300:10)\n' +
+  '    at packageImportsResolve (node:internal/modules/esm/resolve:750:9)\n' +
+  '    at moduleResolve (node:internal/modules/esm/resolve:843:16)\n' +
+  '    at defaultResolve (node:internal/modules/esm/resolve:983:11)\n' +
+  '    at #cachedDefaultResolve (node:internal/modules/esm/loader:731:20)\n' +
+  '    at ModuleLoader.resolve (node:internal/modules/esm/loader:708:38)\n' +
+  '    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:310:38)\n' +
+  '    at ModuleJob._link (node:internal/modules/esm/module_job:182:49)\n' +
+  '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)',
+  code: 'ERR_PACKAGE_IMPORT_NOT_DEFINED',
+  message: 'Package import specifier "#internal/nuxt/paths" is not defined in 
+  package 
+  ./package.json 
+  imported from 
+  ./.nuxt/dist/server/server.mjs',
+}

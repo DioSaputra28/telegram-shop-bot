@@ -1,0 +1,1 @@
+$ grep -n "cdn.tailwindcss.com" telegram-shop-bot/panel/nuxt.config.ts || true

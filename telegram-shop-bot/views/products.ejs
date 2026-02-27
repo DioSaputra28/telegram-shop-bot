@@ -1,0 +1,102 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Kelola Produk</title>
+</head>
+<body class="bg-slate-100">
+  <div class="max-w-7xl mx-auto p-6 space-y-6">
+    <div class="flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Kelola Katalog Produk</h1>
+      <a href="/admin" class="bg-slate-700 text-white px-3 py-2 rounded">Kembali</a>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="bg-white p-4 rounded shadow">
+        <h2 class="font-semibold mb-2">Tambah Platform</h2>
+        <form method="post" action="/admin/platforms" class="grid grid-cols-1 gap-2">
+          <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+          <input name="name" placeholder="Nama platform (Netflix)" class="border rounded px-2 py-2" required />
+          <input name="category" placeholder="Kategori (Streaming)" class="border rounded px-2 py-2" value="General" />
+          <button class="bg-indigo-600 text-white rounded px-3 py-2">Tambah Platform</button>
+        </form>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <h2 class="font-semibold mb-2">Tambah Paket</h2>
+        <form method="post" action="/admin/packages" class="grid grid-cols-1 gap-2">
+          <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+          <select name="platform_id" class="border rounded px-2 py-2" required>
+            <option value="">Pilih platform</option>
+            <% platforms.forEach(p => { %>
+              <option value="<%= p.id %>"><%= p.name %> (<%= p.category %>)</option>
+            <% }) %>
+          </select>
+          <input name="name" placeholder="Nama paket" class="border rounded px-2 py-2" required />
+          <div class="grid grid-cols-3 gap-2">
+            <input name="duration_months" type="number" min="1" placeholder="Durasi" class="border rounded px-2 py-2" required />
+            <input name="price" type="number" min="1" placeholder="Harga" class="border rounded px-2 py-2" required />
+            <input name="stock" type="number" min="0" placeholder="Stok" class="border rounded px-2 py-2" required />
+          </div>
+          <textarea name="description" rows="2" placeholder="Deskripsi" class="border rounded px-2 py-2"></textarea>
+          <textarea name="rules" rows="2" placeholder="Peraturan" class="border rounded px-2 py-2"></textarea>
+          <button class="bg-emerald-600 text-white rounded px-3 py-2">Tambah Paket</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="bg-white p-4 rounded shadow">
+      <h2 class="font-semibold mb-3">Daftar Platform</h2>
+      <div class="space-y-3">
+        <% platforms.forEach(p => { %>
+          <form method="post" action="/admin/platforms/<%= p.id %>/update" class="grid md:grid-cols-5 gap-2 items-center border rounded p-3">
+            <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+            <input name="name" value="<%= p.name %>" class="border rounded px-2 py-2" />
+            <input name="category" value="<%= p.category || 'General' %>" class="border rounded px-2 py-2" />
+            <select name="is_active" class="border rounded px-2 py-2">
+              <option value="1" <%= Number(p.is_active) === 1 ? 'selected' : '' %>>Aktif</option>
+              <option value="0" <%= Number(p.is_active) === 0 ? 'selected' : '' %>>Nonaktif</option>
+            </select>
+            <div class="text-sm text-slate-600">ID: <%= p.id %></div>
+            <button class="bg-blue-600 text-white rounded px-3 py-2">Update</button>
+          </form>
+        <% }) %>
+      </div>
+    </div>
+
+    <div class="bg-white p-4 rounded shadow">
+      <h2 class="font-semibold mb-3">Daftar Paket</h2>
+      <div class="space-y-3">
+        <% packages.forEach(k => { %>
+          <form method="post" action="/admin/packages/<%= k.id %>/update" class="border rounded p-3 space-y-2">
+            <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+            <div class="grid md:grid-cols-6 gap-2">
+              <select name="platform_id" class="border rounded px-2 py-2" required>
+                <% platforms.forEach(p => { %>
+                  <option value="<%= p.id %>" <%= Number(k.platform_id) === Number(p.id) ? 'selected' : '' %>><%= p.name %></option>
+                <% }) %>
+              </select>
+              <input name="name" value="<%= k.name %>" class="border rounded px-2 py-2" />
+              <input name="duration_months" type="number" min="1" value="<%= k.duration_months %>" class="border rounded px-2 py-2" />
+              <input name="price" type="number" min="1" value="<%= k.price %>" class="border rounded px-2 py-2" />
+              <input name="stock" type="number" min="0" value="<%= k.stock %>" class="border rounded px-2 py-2" />
+              <select name="is_active" class="border rounded px-2 py-2">
+                <option value="1" <%= Number(k.is_active) === 1 ? 'selected' : '' %>>Aktif</option>
+                <option value="0" <%= Number(k.is_active) === 0 ? 'selected' : '' %>>Nonaktif</option>
+              </select>
+            </div>
+            <textarea name="description" rows="2" class="border rounded px-2 py-2 w-full"><%= k.description || '' %></textarea>
+            <textarea name="rules" rows="2" class="border rounded px-2 py-2 w-full"><%= k.rules || '' %></textarea>
+            <div class="flex justify-between">
+              <p class="text-xs text-slate-500">ID Paket: <%= k.id %> • Platform: <%= k.platform_name %></p>
+              <button class="bg-green-600 text-white rounded px-3 py-2">Update Paket</button>
+            </div>
+          </form>
+        <% }) %>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

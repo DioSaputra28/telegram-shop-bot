@@ -1,0 +1,52 @@
+
+> build
+> nuxt build
+
+[90m┌[39m  Building Nuxt for production...
+[90m│[39m
+[34m●[39m  Nuxt 3.21.1 (with Nitro 2.13.1, Vite 7.3.1 and Vue 3.5.29)
+[info] [nuxt:tailwindcss] Using Tailwind CSS from ~/assets/css/tailwind.css
+[90m│[39m
+[34m●[39m  Nitro preset: node-server
+[info] Building client...
+[info] [36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+[info] transforming...
+[info] [32m✓[39m 194 modules transformed.
+[info] rendering chunks...
+[info] computing gzip size...
+[info] [2m.nuxt/dist/client/[22m[32mmanifest.json                 [39m[1m[2m  6.00 kB[22m[1m[22m[2m │ gzip:  0.91 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[35mDataTable.Crb-7xi_.css  [39m[1m[2m  0.15 kB[22m[1m[22m[2m │ gzip:  0.13 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[35mButton.7c-YyBLk.css     [39m[1m[2m  0.15 kB[22m[1m[22m[2m │ gzip:  0.13 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[35merror-500.I1Dtv2V5.css  [39m[1m[2m  1.88 kB[22m[1m[22m[2m │ gzip:  0.72 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[35merror-404.DL_4WIao.css  [39m[1m[2m  3.53 kB[22m[1m[22m[2m │ gzip:  1.09 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mn5xtiQ_T.js             [39m[1m[2m  0.25 kB[22m[1m[22m[2m │ gzip:  0.19 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mBqVEp0cX.js             [39m[1m[2m  0.32 kB[22m[1m[22m[2m │ gzip:  0.26 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mBpQrb1zV.js             [39m[1m[2m  0.92 kB[22m[1m[22m[2m │ gzip:  0.54 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mBB1pHSuo.js             [39m[1m[2m  1.05 kB[22m[1m[22m[2m │ gzip:  0.63 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mCgkhlSJE.js             [39m[1m[2m  1.33 kB[22m[1m[22m[2m │ gzip:  0.65 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mC6x8HlIo.js             [39m[1m[2m  1.91 kB[22m[1m[22m[2m │ gzip:  0.85 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mDs7l7FTn.js             [39m[1m[2m  2.02 kB[22m[1m[22m[2m │ gzip:  0.86 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mDu-2arTS.js             [39m[1m[2m  3.39 kB[22m[1m[22m[2m │ gzip:  1.53 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mI9otCQoA.js             [39m[1m[2m  3.76 kB[22m[1m[22m[2m │ gzip:  1.71 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mC8tSSfm0.js             [39m[1m[2m  4.41 kB[22m[1m[22m[2m │ gzip:  1.80 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mBlKBed0C.js             [39m[1m[2m  4.52 kB[22m[1m[22m[2m │ gzip:  1.59 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mC8wFJaYO.js             [39m[1m[2m  5.27 kB[22m[1m[22m[2m │ gzip:  2.08 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mDUqmhFoE.js             [39m[1m[2m  6.03 kB[22m[1m[22m[2m │ gzip:  2.02 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mDev9qpY3.js             [39m[1m[2m  6.68 kB[22m[1m[22m[2m │ gzip:  2.24 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mDatTDF6H.js             [39m[1m[2m  7.27 kB[22m[1m[22m[2m │ gzip:  2.41 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mGhT8ZIr0.js             [39m[1m[2m  8.41 kB[22m[1m[22m[2m │ gzip:  2.79 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mDMzsH1F1.js             [39m[1m[2m  8.70 kB[22m[1m[22m[2m │ gzip:  2.94 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36miNIhdasn.js             [39m[1m[2m  9.38 kB[22m[1m[22m[2m │ gzip:  2.95 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mDterGAf7.js             [39m[1m[2m 10.50 kB[22m[1m[22m[2m │ gzip:  2.65 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mCZJbATFJ.js             [39m[1m[2m 14.53 kB[22m[1m[22m[2m │ gzip:  6.03 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mbxpxs5zm.js             [39m[1m[2m179.91 kB[22m[1m[22m[2m │ gzip: 67.63 kB[22m
+[info] [32m✓ built in 7.89s[39m
+[success] Client built in 7919ms
+[info] Building server...
+[info] [36mvite v7.3.1 [32mbuilding ssr environment for production...[36m[39m
+[info] transforming...
+[info] [32m✓[39m 126 modules transformed.
+[info] rendering chunks...
+[info] [32m✓ built in 6.08s[39m
+[log] [90m│[39m
+[31m■[39m  Nuxt build error: Error: ENOENT: no such file or directory, open '/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/.nuxt/dist/client/manifest.json'

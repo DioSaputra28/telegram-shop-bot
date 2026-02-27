@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Kelola Kupon</title>
+</head>
+<body class="bg-slate-100">
+  <div class="max-w-7xl mx-auto p-6 space-y-6">
+    <div class="flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Kelola Kupon</h1>
+      <a href="/admin" class="bg-slate-700 text-white px-3 py-2 rounded">Kembali</a>
+    </div>
+
+    <div class="bg-white rounded shadow p-4">
+      <h2 class="font-semibold mb-3">Buat Kupon</h2>
+      <form method="post" action="/admin/coupons" class="grid md:grid-cols-4 gap-2">
+        <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+        <input name="code" placeholder="Kode (kosongkan jika auto)" class="border rounded px-2 py-2" />
+        <select name="discount_type" class="border rounded px-2 py-2">
+          <option value="percent">Percent (%)</option>
+          <option value="amount">Nominal (Rp)</option>
+        </select>
+        <input name="discount_value" type="number" min="1" placeholder="Nilai diskon" class="border rounded px-2 py-2" required />
+        <input name="max_usage_per_user" type="number" min="1" placeholder="Maks per user" class="border rounded px-2 py-2" value="1" />
+        <input name="total_quota" type="number" min="1" placeholder="Total kuota" class="border rounded px-2 py-2" value="100" />
+        <input name="starts_at" type="datetime-local" class="border rounded px-2 py-2" />
+        <input name="expires_at" type="datetime-local" class="border rounded px-2 py-2" />
+        <label class="flex items-center gap-2 text-sm"><input type="checkbox" name="auto_generate" value="1" /> Auto generate kode</label>
+        <button class="bg-indigo-600 text-white rounded px-3 py-2">Buat Kupon</button>
+      </form>
+    </div>
+
+    <div class="bg-white rounded shadow p-4">
+      <h2 class="font-semibold mb-3">Daftar Kupon</h2>
+      <div class="space-y-2">
+        <% coupons.forEach(c => { %>
+          <div class="border rounded p-3 flex items-center justify-between">
+            <div>
+              <p class="font-medium"><%= c.code %> • <%= c.discount_type === 'percent' ? (c.discount_value + '%') : ('Rp' + Number(c.discount_value).toLocaleString('id-ID')) %></p>
+              <p class="text-xs text-slate-500">used <%= c.used_count %>/<%= c.total_quota %> • max/user <%= c.max_usage_per_user %> • active: <%= Number(c.is_active)===1?'yes':'no' %></p>
+              <p class="text-xs text-slate-500">start: <%= c.starts_at || '-' %> • exp: <%= c.expires_at || '-' %></p>
+            </div>
+            <form method="post" action="/admin/coupons/<%= c.id %>/toggle">
+              <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+              <button class="px-3 py-1 rounded text-white <%= Number(c.is_active)===1 ? 'bg-red-600':'bg-emerald-600' %>"><%= Number(c.is_active)===1 ? 'Disable':'Enable' %></button>
+            </form>
+          </div>
+        <% }) %>
+      </div>
+    </div>
+
+    <div class="bg-white rounded shadow p-4">
+      <h2 class="font-semibold mb-3">Riwayat Pemakaian Kupon</h2>
+      <div class="space-y-1 text-sm">
+        <% usages.forEach(u => { %>
+          <div class="border rounded p-2">
+            <%= u.created_at %> • <b><%= u.code %></b> • tg:<%= u.telegram_id %> • order:<%= u.order_id || '-' %> • diskon: Rp<%= Number(u.discount_amount).toLocaleString('id-ID') %>
+          </div>
+        <% }) %>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

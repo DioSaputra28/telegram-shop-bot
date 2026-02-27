@@ -1,0 +1,189 @@
+
+> dev
+> nuxt dev --port 3010 --host 127.0.0.1 --port 3010
+
+[log] [90m│[39m
+[34m●[39m  Nuxt 3.21.1 (with Nitro 2.13.1, Vite 7.3.1 and Vue 3.5.29)
+[log] [get-port] Unable to find an available port (tried 3010 on host "127.0.0.1"). Using alternative port 3000.
+[log] 
+  ➜ Local:    http://127.0.0.1:3000/panel/
+  ➜ Network:  use --host to expose
+
+[info] [nuxt:tailwindcss] Using Tailwind CSS from ~/assets/css/tailwind.css
+[success] Vite client built in 83ms
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m (x2)
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m (x3)
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m (x4)
+[success] Vite server built in 1537ms
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m (x5)
+[info] [32mpage reload [39m[2mvirtual:nuxt:%2Froot%2F.config%2Fsuperpowers%2Fworktrees%2Fworkspace%2Fpanel-tailwind-color-fix%2Ftelegram-shop-bot%2Fpanel%2F.nuxt%2Fmiddleware.mjs[22m
+[info] [32mpage reload [39m[2mvirtual:nuxt:%2Froot%2F.config%2Fsuperpowers%2Fworktrees%2Fworkspace%2Fpanel-tailwind-color-fix%2Ftelegram-shop-bot%2Fpanel%2F.nuxt%2Fmiddleware.mjs[22m (x2)
+[success] [nitro] Nuxt Nitro server built in 1605ms
+[info] Vite server warmed up in 1ms
+[info] Vite client warmed up in 20ms
+[info] [nuxt] Compiled `plugins.client.mjs` in 596.37ms
+[info] [nuxt] Compiled `types/plugins.d.ts` in 621.66ms
+[info] [32mhmr update [39m[2m/assets/css/tailwind.css[22m
+[info] .nuxt/dist directory has been removed. Restarting Nuxt...
+[info] [nuxt:tailwindcss] Using Tailwind CSS from ~/assets/css/tailwind.css
+[success] Vite client built in 44ms
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m (x2)
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m (x3)
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m (x4)
+[success] Vite server built in 1774ms
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m (x5)
+[success] [nitro] Nuxt Nitro server built in 1890ms
+[info] Vite server warmed up in 1ms
+[info] Vite client warmed up in 8ms
+[info] .nuxt/dist directory has been removed. Restarting Nuxt...
+[info] [nuxt:tailwindcss] Using Tailwind CSS from ~/assets/css/tailwind.css
+[success] Vite client built in 18ms
+[success] Vite server built in 1538ms
+[success] [nitro] Nuxt Nitro server built in 1945ms
+[info] Vite server warmed up in 2ms
+[info] Vite client warmed up in 12ms
+[success] [nitro] Nuxt Nitro server built in 1348ms
+[info] [32mhmr update [39m[2m/assets/css/tailwind.css[22m
+[info] [32mhmr update [39m[2m/assets/css/tailwind.css[22m (x2)
+[info] .nuxt/dist directory has been removed. Restarting Nuxt...
+[info] [nuxt:tailwindcss] Using Tailwind CSS from ~/assets/css/tailwind.css
+[success] Vite client built in 28ms
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m (x2)
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m (x3)
+[error] Cannot restart nuxt:  ENOENT: no such file or directory, open '/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/.nuxt/dist/server/server.mjs'
+  at async open (node:internal/fs/promises:636:25)
+  at async writeFile (node:internal/fs/promises:1205:14)
+  at async Promise.all (index 0)
+  at async writeDevServer (node_modules/@nuxt/vite-builder/dist/index.mjs:446:2)
+  at async buildServer (node_modules/@nuxt/vite-builder/dist/index.mjs:1207:42)
+  at async withLogs (node_modules/@nuxt/vite-builder/dist/index.mjs:1964:2)
+  at async handleSerialBuilds (node_modules/@nuxt/vite-builder/dist/index.mjs:1959:2)
+  at async bundle (node_modules/@nuxt/vite-builder/dist/index.mjs:1924:7)
+  at async bundle (node_modules/nuxt/dist/index.mjs:7380:5)
+  at async build (node_modules/nuxt/dist/index.mjs:7232:3)
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m (x4)
+[error] Pre-transform error: Failed to resolve import "#app-manifest" from "node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/root/.config/superpowers/worktrees/workspace/panel-tailwind-color-fix/telegram-shop-bot/panel/node_modules/nuxt/dist/app/composables/manifest.js?v=87ffca8b[39m:12:22
+[33m  10 |    }
+  11 |    if (false) {
+  12 |      manifest = import("#app-manifest");
+     |                        ^
+  13 |    } else {
+  14 |      manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {[39m (x5)
+[info] [32mpage reload [39m[2m.sisyphus/evidence/task-7-build.exit[22m

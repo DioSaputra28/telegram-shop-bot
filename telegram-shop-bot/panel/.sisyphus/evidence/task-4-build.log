@@ -1,0 +1,103 @@
+
+> build
+> nuxt build
+
+[90m┌[39m  Building Nuxt for production...
+[90m│[39m
+[34m●[39m  Nuxt 3.21.1 (with Nitro 2.13.1, Vite 7.3.1 and Vue 3.5.29)
+[info] [nuxt:tailwindcss] Using Tailwind CSS from ~/assets/css/tailwind.css
+[90m│[39m
+[34m●[39m  Nitro preset: node-server
+[info] Building client...
+[info] [36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+[info] transforming...
+[info] [32m✓[39m 170 modules transformed.
+[info] rendering chunks...
+[info] computing gzip size...
+[info] [2m.nuxt/dist/client/[22m[32mmanifest.json                 [39m[1m[2m  4.38 kB[22m[1m[22m[2m │ gzip:  0.69 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[35merror-500.I1Dtv2V5.css  [39m[1m[2m  1.88 kB[22m[1m[22m[2m │ gzip:  0.72 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[35merror-404.DL_4WIao.css  [39m[1m[2m  3.53 kB[22m[1m[22m[2m │ gzip:  1.09 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mDvspq6p3.js             [39m[1m[2m  0.25 kB[22m[1m[22m[2m │ gzip:  0.19 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mDR-cHSex.js             [39m[1m[2m  0.32 kB[22m[1m[22m[2m │ gzip:  0.26 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mBbHq4IoN.js             [39m[1m[2m  0.92 kB[22m[1m[22m[2m │ gzip:  0.54 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mCxjNwuaG.js             [39m[1m[2m  1.04 kB[22m[1m[22m[2m │ gzip:  0.63 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mDtUATkyH.js             [39m[1m[2m  3.39 kB[22m[1m[22m[2m │ gzip:  1.53 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mcnRXsvxs.js             [39m[1m[2m  3.76 kB[22m[1m[22m[2m │ gzip:  1.71 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mDnX29572.js             [39m[1m[2m  4.40 kB[22m[1m[22m[2m │ gzip:  1.79 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mq1nTcN6V.js             [39m[1m[2m  5.27 kB[22m[1m[22m[2m │ gzip:  2.08 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36m8HLiuNoZ.js             [39m[1m[2m  5.69 kB[22m[1m[22m[2m │ gzip:  1.90 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mClwOv2XF.js             [39m[1m[2m  5.87 kB[22m[1m[22m[2m │ gzip:  2.16 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mB2ECqAkh.js             [39m[1m[2m  6.62 kB[22m[1m[22m[2m │ gzip:  2.23 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mDL7LBree.js             [39m[1m[2m  6.92 kB[22m[1m[22m[2m │ gzip:  2.41 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mBucMkVXY.js             [39m[1m[2m  8.58 kB[22m[1m[22m[2m │ gzip:  2.70 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mBpCr3hSN.js             [39m[1m[2m 10.44 kB[22m[1m[22m[2m │ gzip:  2.64 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mBge3b5XS.js             [39m[1m[2m 14.54 kB[22m[1m[22m[2m │ gzip:  6.03 kB[22m
+[info] [2m.nuxt/dist/client/[22m[2m_nuxt/[22m[36mTx-a6y4f.js             [39m[1m[2m176.53 kB[22m[1m[22m[2m │ gzip: 66.32 kB[22m
+[info] [32m✓ built in 5.84s[39m
+[success] Client built in 5893ms
+[info] Building server...
+[info] [36mvite v7.3.1 [32mbuilding ssr environment for production...[36m[39m
+[info] transforming...
+[info] [32m✓[39m 100 modules transformed.
+[info] rendering chunks...
+[info] [32m✓ built in 3.91s[39m
+[success] Server built in 3919ms
+[success] [nitro] Generated public .output/public
+[info] [nitro] Building Nuxt Nitro server (preset: `node-server`, compatibility date: `2024-04-03`)
+[success] [nitro] Nuxt Nitro server built
+  ├─ .output/server/chunks/_/error-500.mjs (4.9 kB) (2.06 kB gzip)
+  ├─ .output/server/chunks/_/error-500.mjs.map (182 B) (154 B gzip)
+  ├─ .output/server/chunks/build/auth-DdvAQhRZ.mjs (1.15 kB) (563 B gzip)
+  ├─ .output/server/chunks/build/auth-DdvAQhRZ.mjs.map (599 B) (314 B gzip)
+  ├─ .output/server/chunks/build/client.precomputed.mjs (8.48 kB) (1.1 kB gzip)
+  ├─ .output/server/chunks/build/client.precomputed.mjs.map (8.89 kB) (558 B gzip)
+  ├─ .output/server/chunks/build/coupons-DywAPLN4.mjs (47.6 kB) (5.19 kB gzip)
+  ├─ .output/server/chunks/build/coupons-DywAPLN4.mjs.map (31.1 kB) (4.17 kB gzip)
+  ├─ .output/server/chunks/build/entry-styles.D2NNnErh.mjs (33.1 kB) (6.63 kB gzip)
+  ├─ .output/server/chunks/build/entry-styles.D2NNnErh.mjs.map (420 B) (238 B gzip)
+  ├─ .output/server/chunks/build/error-404-Bu4AyO5u.mjs (5.65 kB) (2.25 kB gzip)
+  ├─ .output/server/chunks/build/error-404-Bu4AyO5u.mjs.map (2.22 kB) (731 B gzip)
+  ├─ .output/server/chunks/build/error-404-styles.CiJjK6WX.mjs (3.81 kB) (1.22 kB gzip)
+  ├─ .output/server/chunks/build/error-404-styles.CiJjK6WX.mjs.map (300 B) (200 B gzip)
+  ├─ .output/server/chunks/build/error-500-BB8h10uP.mjs (4.75 kB) (1.95 kB gzip)
+  ├─ .output/server/chunks/build/error-500-BB8h10uP.mjs.map (1.62 kB) (562 B gzip)
+  ├─ .output/server/chunks/build/error-500-styles.ulHNpcF1.mjs (2.16 kB) (853 B gzip)
+  ├─ .output/server/chunks/build/error-500-styles.ulHNpcF1.mjs.map (300 B) (195 B gzip)
+  ├─ .output/server/chunks/build/fetch-SFuSWg1i.mjs (17.1 kB) (4.4 kB gzip)
+  ├─ .output/server/chunks/build/fetch-SFuSWg1i.mjs.map (19 kB) (4.21 kB gzip)
+  ├─ .output/server/chunks/build/index-lL0fGVHc.mjs (28.1 kB) (3.8 kB gzip)
+  ├─ .output/server/chunks/build/index-lL0fGVHc.mjs.map (17.9 kB) (2.83 kB gzip)
+  ├─ .output/server/chunks/build/login-BNlRhY_V.mjs (5.58 kB) (1.87 kB gzip)
+  ├─ .output/server/chunks/build/login-BNlRhY_V.mjs.map (2.39 kB) (775 B gzip)
+  ├─ .output/server/chunks/build/nuxt-link-C9mLJbFH.mjs (9.92 kB) (2.6 kB gzip)
+  ├─ .output/server/chunks/build/nuxt-link-C9mLJbFH.mjs.map (8.91 kB) (2.11 kB gzip)
+  ├─ .output/server/chunks/build/orders-DRAiyE9u.mjs (30.4 kB) (4.01 kB gzip)
+  ├─ .output/server/chunks/build/orders-DRAiyE9u.mjs.map (18.7 kB) (3.09 kB gzip)
+  ├─ .output/server/chunks/build/PanelShell-BZe49DNA.mjs (7.73 kB) (2.29 kB gzip)
+  ├─ .output/server/chunks/build/PanelShell-BZe49DNA.mjs.map (3.28 kB) (1.01 kB gzip)
+  ├─ .output/server/chunks/build/products-CUh4uMdi.mjs (61.6 kB) (5.6 kB gzip)
+  ├─ .output/server/chunks/build/products-CUh4uMdi.mjs.map (38.8 kB) (4.44 kB gzip)
+  ├─ .output/server/chunks/build/server.mjs (33.7 kB) (8.93 kB gzip)
+  ├─ .output/server/chunks/build/server.mjs.map (35.5 kB) (6.07 kB gzip)
+  ├─ .output/server/chunks/build/settings-DiT0tQ2u.mjs (4.61 kB) (1.33 kB gzip)
+  ├─ .output/server/chunks/build/settings-DiT0tQ2u.mjs.map (2.53 kB) (823 B gzip)
+  ├─ .output/server/chunks/build/styles.mjs (847 B) (315 B gzip)
+  ├─ .output/server/chunks/build/styles.mjs.map (537 B) (214 B gzip)
+  ├─ .output/server/chunks/build/usePanel-BLlmr5au.mjs (1.75 kB) (777 B gzip)
+  ├─ .output/server/chunks/build/usePanel-BLlmr5au.mjs.map (1.9 kB) (657 B gzip)
+  ├─ .output/server/chunks/build/users-hlxfN2PQ.mjs (42.2 kB) (4.65 kB gzip)
+  ├─ .output/server/chunks/build/users-hlxfN2PQ.mjs.map (28.6 kB) (3.84 kB gzip)
+  ├─ .output/server/chunks/build/v3-DUn8ubpk.mjs (702 B) (376 B gzip)
+  ├─ .output/server/chunks/build/v3-DUn8ubpk.mjs.map (662 B) (331 B gzip)
+  ├─ .output/server/chunks/nitro/nitro.mjs (166 kB) (41.5 kB gzip)
+  ├─ .output/server/chunks/nitro/nitro.mjs.map (3.1 kB) (780 B gzip)
+  ├─ .output/server/chunks/routes/renderer.mjs (16.9 kB) (5.43 kB gzip)
+  ├─ .output/server/chunks/routes/renderer.mjs.map (845 B) (273 B gzip)
+  ├─ .output/server/chunks/virtual/_virtual_spa-template.mjs (94 B) (100 B gzip)
+  ├─ .output/server/chunks/virtual/_virtual_spa-template.mjs.map (90 B) (98 B gzip)
+  ├─ .output/server/index.mjs (353 B) (205 B gzip)
+  └─ .output/server/package.json (765 B) (340 B gzip)
+Σ Total size: 2.38 MB (545 kB gzip)
+[success] [nitro] You can preview this build using `node .output/server/index.mjs`
+[log] [90m│[39m
+[90m└[39m  ✨ Build complete!

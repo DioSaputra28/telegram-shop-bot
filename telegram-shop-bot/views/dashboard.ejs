@@ -1,0 +1,93 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Admin Dashboard</title>
+</head>
+<body class="bg-slate-100">
+  <div class="max-w-6xl mx-auto p-6">
+    <div class="flex justify-between items-center mb-4">
+      <h1 class="text-2xl font-bold">Dashboard</h1>
+      <div class="flex gap-2">
+        <a href="/admin/products" class="bg-indigo-600 text-white px-3 py-2 rounded">Kelola Produk</a>
+        <a href="/admin/coupons" class="bg-amber-600 text-white px-3 py-2 rounded">Kelola Kupon</a>
+        <a href="/admin/users" class="bg-emerald-600 text-white px-3 py-2 rounded">Kelola Users</a>
+        <form method="post" action="/admin/logout">
+          <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+          <button class="bg-slate-700 text-white px-3 py-2 rounded">Logout</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-7 gap-3 mb-6">
+      <div class="bg-white p-4 rounded shadow"><p class="text-sm text-slate-500">Users</p><p class="text-2xl font-semibold"><%= stats.users.c %></p></div>
+      <div class="bg-white p-4 rounded shadow"><p class="text-sm text-slate-500">Platforms</p><p class="text-2xl font-semibold"><%= stats.platforms.c %></p></div>
+      <div class="bg-white p-4 rounded shadow"><p class="text-sm text-slate-500">Packages</p><p class="text-2xl font-semibold"><%= stats.products.c %></p></div>
+      <div class="bg-white p-4 rounded shadow"><p class="text-sm text-slate-500">Admin Users</p><p class="text-2xl font-semibold"><%= stats.adminUsers.c %></p></div>
+      <div class="bg-white p-4 rounded shadow"><p class="text-sm text-slate-500">Active Coupons</p><p class="text-2xl font-semibold"><%= stats.coupons.c %></p></div>
+      <div class="bg-white p-4 rounded shadow"><p class="text-sm text-slate-500">Orders</p><p class="text-2xl font-semibold"><%= stats.orders.c %></p></div>
+      <div class="bg-white p-4 rounded shadow"><p class="text-sm text-slate-500">Pending Deposits</p><p class="text-2xl font-semibold"><%= stats.pendingDeposits.c %></p></div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="bg-white rounded shadow p-4">
+        <h2 class="font-semibold mb-3">Pending Deposits</h2>
+        <% if (!pendingDeposits.length) { %>
+          <p class="text-slate-500">Tidak ada pending deposit.</p>
+        <% } %>
+        <div class="space-y-2">
+          <% pendingDeposits.forEach(d => { %>
+            <div class="border rounded p-3 flex items-center justify-between">
+              <div>
+                <p class="font-medium"><%= d.first_name || '-' %> (@<%= d.username || '-' %>)</p>
+                <p class="text-sm text-slate-600">tg_id: <%= d.telegram_id %> • Amount: Rp<%= Number(d.amount).toLocaleString('id-ID') %></p>
+              </div>
+              <div class="flex gap-2">
+                <form method="post" action="/admin/deposits/<%= d.id %>/approve">
+                  <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+                  <button class="bg-green-600 text-white px-2 py-1 rounded">Approve</button>
+                </form>
+                <form method="post" action="/admin/deposits/<%= d.id %>/reject">
+                  <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+                  <button class="bg-red-600 text-white px-2 py-1 rounded">Reject</button>
+                </form>
+              </div>
+            </div>
+          <% }) %>
+        </div>
+      </div>
+
+      <div class="bg-white rounded shadow p-4">
+        <h2 class="font-semibold mb-3">Recent Orders</h2>
+        <% if (!recentOrders.length) { %>
+          <p class="text-slate-500">Belum ada order.</p>
+        <% } else { %>
+          <div class="space-y-2">
+            <% recentOrders.forEach(o => { %>
+              <div class="border rounded p-2 space-y-1">
+                <p class="font-medium">#<%= o.id %> • <%= o.product_name %> - Rp<%= Number(o.price).toLocaleString('id-ID') %></p>
+                <p class="text-xs text-slate-500">user: <%= o.first_name || '-' %> (tg: <%= o.telegram_id %>) • status: <%= o.status || '-' %></p>
+                <p class="text-xs text-slate-500"><%= o.created_at %></p>
+                <% if (o.status === 'paid_waiting_manual') { %>
+                  <div class="flex gap-2 pt-1">
+                    <form method="post" action="/admin/orders/<%= o.id %>/deliver">
+                      <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+                      <button class="bg-green-600 text-white px-2 py-1 rounded">Delivered</button>
+                    </form>
+                    <form method="post" action="/admin/orders/<%= o.id %>/refund">
+                      <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+                      <button class="bg-red-600 text-white px-2 py-1 rounded">Refund</button>
+                    </form>
+                  </div>
+                <% } %>
+              </div>
+            <% }) %>
+          </div>
+        <% } %>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

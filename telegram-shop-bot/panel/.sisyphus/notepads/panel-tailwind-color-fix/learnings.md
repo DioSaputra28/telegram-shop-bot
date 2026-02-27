@@ -1,0 +1,17 @@
+- 2026-02-27: Removed Tailwind CDN script injection from `app.head` in `nuxt.config.ts`; preserved Google Fonts + Material Symbols links.
+- 2026-02-27: Installed Tailwind CSS v3.4.19 with @nuxtjs/tailwindcss, @tailwindcss/forms, and @tailwindcss/container-queries; configured Nuxt modules + tailwindcss options to use ~/assets/css/tailwind.css and tailwind.config.cjs.
+- 2026-02-27: Added `assets/css/tailwind.css` Tailwind directives entrypoint and updated Nuxt global `css:` order to load it before `~/assets/css/main.css`.
+- 2026-02-27: Verified Tailwind entrypoint + css order; captured grep/build logs in `.sisyphus/evidence/task-3-*.txt`.
+- 2026-02-27: Added `tailwind.config.cjs` with `code.html` palette tokens, font families, border radius scale, darkMode class, and forms/container-queries plugins; validated config/plugin loading and successful build.
+- 2026-02-27: Added \ with class-based dark mode and code.html-aligned design tokens so Nuxt Tailwind scans Vue/TS sources consistently.
+- 2026-02-27: Confirmed @tailwindcss/forms and @tailwindcss/container-queries resolve via plugin requires in Tailwind config.
+- 2026-02-27: Correction: Added tailwind.config.cjs with class-based dark mode and code.html-aligned design tokens so Nuxt Tailwind scans Vue/TS sources consistently.
+- 2026-02-27: Added dev-only `/panel/styleguide` page gated by `import.meta.dev` or `runtimeConfig.public.enableStyleguide` (default false) for visual QA without `/panel-api`.
+- 2026-02-27: Nuxt components auto-import fix: set `components: [{ path: '~/components', pathPrefix: false }]` so `components/ui/*` is usable as `<Button>`, `<Input>`, etc.
+- 2026-02-27: Hands-on QA via Playwright MCP is currently blocked: Chromium/Chrome not found at `/opt/google/chrome/chrome`, and `browser_install` MCP request timed out. Plan: rely on Task 13 Playwright setup for screenshot evidence.
+- 2026-02-27: `npx nuxi preview` may bind to IPv6 only (`[::]`) here; use `NITRO_HOST=127.0.0.1 npx nuxi preview --port 3011` so `curl http://127.0.0.1:3011/...` works.
+- 2026-02-27: `components/ui/Card.vue` color normalization: replace hex + Tailwind palette colors with `primary/success/danger` + `surface/text/border` tokens from `tailwind.config.cjs`.
+- 2026-02-27: Normalized remaining UI components (`components/ui/DataTable.vue`, `components/ui/Modal.vue`, `components/ui/Checkbox.vue`, `components/ui/StatCard.vue`, `components/ui/PageHeader.vue`) to token palette; added Biome `noUnusedVariables` ignores where Vue template usage isn't detected.
+- 2026-02-27: `components/ui/DataTable.vue` uses token palette-only classes (no `[#...]` or Tailwind palette colors like `emerald-*`, `blue-*`, `slate-*`); build verified with `npm run build`.
+- 2026-02-27: `components/ui/DataTable.vue` public API: removed `success`/`danger` from `IconColor` and removed those keys from `iconColors` (token-only classes preserved).
+2026-02-27: Evidence collected: No matches found for bg-\[#, text-\[#, border-\[# patterns in Nuxt panel source under the panel root. Read-only scan completed.

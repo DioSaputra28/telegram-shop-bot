@@ -1,0 +1,19 @@
+HTTP/1.1 404 Not Found
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+referrer-policy: no-referrer
+content-security-policy: script-src 'none'; frame-ancestors 'none';
+cache-control: no-cache
+Date: Fri, 27 Feb 2026 13:18:08 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Content-Length: 149
+
+{
+  "error": true,
+  "url": "http://127.0.0.1:3011/panel/styleguide",
+  "statusCode": 404,
+  "statusMessage": "Not Found",
+  "message": "Not Found"
+}

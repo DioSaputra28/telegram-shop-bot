@@ -1,0 +1,12 @@
+node_modules/
+panel/node_modules/
+panel/.nuxt/
+panel/.output/
+panel/dist/
+.venv/
+venv/
+telegram-downloader-bot/venv/
+*.pyc
+__pycache__/
+.env
+.DS_Store
